@@ -1,5 +1,10 @@
 ﻿# SnowRunner-Tool Changes
 
+## v1.0.5.5 (19.12.2026)
+- Fix startup crash after dependency updates (ControlzEx reverted to 5.x for MahApps.Metro 2.x, replaced icon removed in IconPacks 6)
+- Fix Zip Slip vulnerability when extracting archives (CodeQL)
+- Update NuGet packages (Serilog 4.4.2, Serilog.Sinks.Console 6.1.2, Serilog.Sinks.File 8.0.0, test packages)
+
 ## v1.0.5.4 (19.09.2026)
 - Migrate to .NET 8 / SDK-style project
 - Fix cheat crash with negative money and profile JSON parsing (#42, #49)

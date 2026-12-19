@@ -3,7 +3,7 @@
 #include <idp.iss>
 
 #define MyAppName "SnowRunner-Tool"
-#define MyAppVersion "1.0.5.4"
+#define MyAppVersion "1.0.5.5"
 #define MyAppPublisher "elpatron68"
 #define MyAppURL "https://github.com/elpatron68/SnowRunner-Tool"
 #define MyAppExeName "SnowRunner-Tool.exe"

@@ -1,5 +1,8 @@
 ﻿# SnowRunner-Tool Changes
 
+## v1.0.5.6 (19.12.2026)
+- Update UI framework to MahApps.Metro 3.0.0 and ControlzEx 7.0.4
+
 ## v1.0.5.5 (19.12.2026)
 - Fix startup crash after dependency updates (ControlzEx reverted to 5.x for MahApps.Metro 2.x, replaced icon removed in IconPacks 6)
 - Fix Zip Slip vulnerability when extracting archives (CodeQL)

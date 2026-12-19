@@ -161,14 +161,14 @@
                           Header="_Money"
                           >
                     <MenuItem.Icon>
-                        <iconPacks:PackIconBoxIcons Kind="RegularMoney" />
+                        <iconPacks:PackIconBoxIcons Kind="RegularDollarCircle" />
                     </MenuItem.Icon>
                     <MenuItem x:Name="MnMoneyCheat1"
                           Header="Money #_1"
                           Click="MnMoneyCheat_Click"                             
                           >
                         <MenuItem.Icon>
-                            <iconPacks:PackIconBoxIcons Kind="RegularMoney" />
+                            <iconPacks:PackIconBoxIcons Kind="RegularDollarCircle" />
                         </MenuItem.Icon>
                     </MenuItem>
                     <MenuItem x:Name="MnMoneyCheat2"
@@ -176,7 +176,7 @@
                           Click="MnMoneyCheat_Click"                             
                           >
                         <MenuItem.Icon>
-                            <iconPacks:PackIconBoxIcons Kind="RegularMoney" />
+                            <iconPacks:PackIconBoxIcons Kind="RegularDollarCircle" />
                         </MenuItem.Icon>
                     </MenuItem>
                     <MenuItem x:Name="MnMoneyCheat3"
@@ -184,7 +184,7 @@
                           Click="MnMoneyCheat_Click"                             
                           >
                         <MenuItem.Icon>
-                            <iconPacks:PackIconBoxIcons Kind="RegularMoney" />
+                            <iconPacks:PackIconBoxIcons Kind="RegularDollarCircle" />
                         </MenuItem.Icon>
                     </MenuItem>
                     <MenuItem x:Name="MnMoneyCheat4"
@@ -192,7 +192,7 @@
                           Click="MnMoneyCheat_Click"                             
                           >
                         <MenuItem.Icon>
-                            <iconPacks:PackIconBoxIcons Kind="RegularMoney" />
+                            <iconPacks:PackIconBoxIcons Kind="RegularDollarCircle" />
                         </MenuItem.Icon>
                     </MenuItem>
 

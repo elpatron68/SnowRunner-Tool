@@ -154,11 +154,12 @@ namespace SnowRunner_Tool
                     // 
                     if (entry.FullName.Contains("CompleteSave"))
                     {
-                        if (entry.FullName.Equals("CompleteSave." + extension)) 
+                        string destination = ZipExtractHelperClass.GetSafeExtractPath(tempDir, entry.FullName);
+                        if (entry.FullName.Equals("CompleteSave." + extension))
                         {
-                            returnPath = Path.GetFullPath(Path.Combine(tempDir, entry.FullName));
+                            returnPath = destination;
                         }
-                        entry.ExtractToFile(Path.GetFullPath(Path.Combine(tempDir, entry.FullName)), true);
+                        entry.ExtractToFile(destination, true);
                     }
                 }    
             }

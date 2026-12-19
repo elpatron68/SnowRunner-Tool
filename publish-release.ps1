@@ -1,6 +1,6 @@
 # Build release artifacts for SnowRunner-Tool (portable zip + Inno setup zip)
 param(
-    [string]$Version = "1.0.5.5"
+    [string]$Version = "1.0.5.6"
 )
 
 $ErrorActionPreference = "Stop"

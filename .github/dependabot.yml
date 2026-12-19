@@ -9,9 +9,10 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
-
-
-    ignore:
-      # MahApps.Metro 2.x requires ControlzEx 5.x; 6+/7+ crashes at startup (MissingFieldException)
-      - dependency-name: "ControlzEx"
-        update-types: ["version-update:semver-major"]
+    groups:
+      # MahApps.Metro depends on a matching ControlzEx major version;
+      # updating them separately crashed the app at startup (MissingFieldException).
+      mahapps:
+        patterns:
+          - "MahApps.Metro*"
+          - "ControlzEx"
